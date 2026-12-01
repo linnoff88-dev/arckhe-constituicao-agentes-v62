@@ -38,13 +38,13 @@ Curso: `~/projetos/constituicao-agentes-v62` (formato-curso-v6, ediêÂ§ê�
 
 ## VerificaêÂ§êÂ£o (numa cêÂ³pia isolada ê¢â¬â nunca monte no repositêÂ³rio real)
 ```bash
-S=$(mktemp -d); cp -r ~/projetos/constituicao-agentes-v62/{aulas,assets,curso.json,landing.html} $S/
+S=$(mktemp -d); cp -r ~/projetos/arckhe-constituicao-agentes-v62/{aulas,assets,curso.json,landing.html} $S/
 # na cêÂ³pia, apague as aulas que nêÂ£o sêÂ£o suas, exceto a sua (o montador numera pelo que existir)
 # se assets/img/aula-N.webp ou trilha.webp ainda nêÂ£o existir na cêÂ³pia, crie um placeholder 1280x720 (PIL) Sêâ na cêÂ³pia
 python3 ~/.claude/skills/formato-curso-v6/scripts/montar-curso.py $S
 node ~/.claude/skills/formato-curso-v6/scripts/auditar-curso.cjs $S/curso.html
 ```
 Meta: a aula ê¢â°Â¥9/10 (mire 10) e sem falha nos critêÂ©rios 7, 8 e 10. FaêÂ§a o leitor simulado (`TESTE-HUMANO.md` êÂ§1) e corrija.
-Copie de volta para `~/projetos/constituicao-agentes-v62/aulas/` **sêÂ³** o seu `aula-N.html`. NêÂ£o toque em `assets/img/`, `curso.json` nem em outras aulas. NêÂ£o faêÂ§a commit.
+Copie de volta para `~/projetos/arckhe-constituicao-agentes-v62/aulas/` **sêÂ³** o seu `aula-N.html`. NêÂ£o toque em `assets/img/`, `curso.json` nem em outras aulas. NêÂ£o faêÂ§a commit.
 
 Relate: nota do auditor, o que corrigiu e qualquer dêÂºvida de conteêÂºdo.
