@@ -14,7 +14,7 @@ Curso: `~/projetos/constituicao-agentes-v62` (formato-curso-v6, ediêÂ§ê�
 4. `aulas/aula-1.html` ê¢â¬â **aula-modelo aprovada (10/10)**: copie estrutura, tom, tamanho e padrêÂ£o de visuais.
 
 ## Regras deste curso
-- `<section class="view" id="v-aula-N" data-aula="N" data-tempo="NNmin">`; kicker "Aula N de 5"; rodapêÂ© `<p class="aula-pe">Aula N êÂ· ConstituiêÂ§êÂ£o dos Agentes v6.2 êÂ· ARCKHê AI PRO</p>`; nav `ê¢â Â trilha` / `prêÂ³xima aula ê¢â â` (#aula-N+1; na aula 5 o prêÂ³ximo êÂ© `#trilha` com texto "voltar êÂ  trilha ê¢â â").
+- `<section class="view" id="v-aula-N" data-aula="N" data-tempo="NNmin">`; kicker "Aula N de 5"; rodapêÂ© `<p class="aula-pe">Aula N êÂ· ConstituiêÂ§êÂ£o dos Agentes v6.2 êÂ· ARCKHÉ AI PRO</p>`; nav `ê¢â Â trilha` / `prêÂ³xima aula ê¢â â` (#aula-N+1; na aula 5 o prêÂ³ximo êÂ© `#trilha` com texto "voltar êÂ  trilha ê¢â â").
 - Cena: `<figure class="cena"><img src="assets/img/aula-N.webp" width="1280" height="720" alt="ê¢â¬Â¦">` ê¢â¬â as imagens jêÂ¡ existem/estêÂ£o sendo geradas com estas situaêÂ§êÂµes (alt coerente):
   - aula-2: Edson, dono do escritêÂ³rio de contabilidade, escreve êÂ  caneta numa folha dividida em trêÂªs blocos, cafêÂ© ao lado, estantes de pastas.
   - aula-3: Rosana e uma recepcionista jovem diante de um quadro branco com uma tabela de quatro linhas, apontando para uma linha.
