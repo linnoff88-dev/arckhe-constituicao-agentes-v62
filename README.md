@@ -19,9 +19,9 @@ uma pessoa, casos difíceis com o porquê — e testá-la no chat de IA que voc�
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha do curso](https://linnoff88-dev.github.io/arckhe-constituicao-agentes-v62/cursos/322-constituicao-dos-agentes-v6-2-escreva-as-regras-de-julgamento-do-seu-agente/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-constituicao-agentes-v62/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-constituicao-agentes-v62/cursos/)
+- [Ficha do curso](https://linnoff88-dev.github.io/arckhe-constituicao-agentes-v62/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-constituicao-agentes-v62/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-constituicao-agentes-v62/)
 
 ---
 
