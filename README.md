@@ -25,4 +25,4 @@ uma pessoa, casos difíceis com o porquê — e testá-la no chat de IA que voc�
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-constituicao-agentes-v62) · conteúdo aberto e gratuito.
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-constituicao-agentes-v62/) · conteúdo aberto e gratuito.
