@@ -14,7 +14,7 @@ Curso: `~/projetos/constituicao-agentes-v62` (formato-curso-v6, edição 6.2, `"
 4. `aulas/aula-1.html` — **aula-modelo aprovada (10/10)**: copie estrutura, tom, tamanho e padrão de visuais.
 
 ## Regras deste curso
-- `<section class="view" id="v-aula-N" data-aula="N" data-tempo="NNmin">`; kicker "Aula N de 5"; rodapé `<p class="aula-pe">Aula N · Constituição dos Agentes v6.2 · ARCKHÉ AI.CLUB PRO</p>`; nav `← trilha` / `próxima aula →` (#aula-N+1; na aula 5 o próximo é `#trilha` com texto "voltar à trilha →").
+- `<section class="view" id="v-aula-N" data-aula="N" data-tempo="NNmin">`; kicker "Aula N de 5"; rodapé `<p class="aula-pe">Aula N · Constituição dos Agentes v6.2 · ARCKHÉ AI PRO</p>`; nav `← trilha` / `próxima aula →` (#aula-N+1; na aula 5 o próximo é `#trilha` com texto "voltar à trilha →").
 - Cena: `<figure class="cena"><img src="assets/img/aula-N.webp" width="1280" height="720" alt="…">` — as imagens já existem/estão sendo geradas com estas situações (alt coerente):
   - aula-2: Edson, dono do escritório de contabilidade, escreve à caneta numa folha dividida em três blocos, café ao lado, estantes de pastas.
   - aula-3: Rosana e uma recepcionista jovem diante de um quadro branco com uma tabela de quatro linhas, apontando para uma linha.
@@ -38,13 +38,13 @@ Curso: `~/projetos/constituicao-agentes-v62` (formato-curso-v6, edição 6.2, `"
 
 ## Verificação (numa cópia isolada — nunca monte no repositório real)
 ```bash
-S=$(mktemp -d); cp -r ~/projetos/constituicao-agentes-v62/{aulas,assets,curso.json,landing.html} $S/
+S=$(mktemp -d); cp -r ~/projetos/arckhe-constituicao-agentes-v62/{aulas,assets,curso.json,landing.html} $S/
 # na cópia, apague as aulas que não são suas, exceto a sua (o montador numera pelo que existir)
 # se assets/img/aula-N.webp ou trilha.webp ainda não existir na cópia, crie um placeholder 1280x720 (PIL) SÓ na cópia
 python3 ~/.claude/skills/formato-curso-v6/scripts/montar-curso.py $S
 node ~/.claude/skills/formato-curso-v6/scripts/auditar-curso.cjs $S/curso.html
 ```
 Meta: a aula ≥9/10 (mire 10) e sem falha nos critérios 7, 8 e 10. Faça o leitor simulado (`TESTE-HUMANO.md` §1) e corrija.
-Copie de volta para `~/projetos/constituicao-agentes-v62/aulas/` **só** o seu `aula-N.html`. Não toque em `assets/img/`, `curso.json` nem em outras aulas. Não faça commit.
+Copie de volta para `~/projetos/arckhe-constituicao-agentes-v62/aulas/` **só** o seu `aula-N.html`. Não toque em `assets/img/`, `curso.json` nem em outras aulas. Não faça commit.
 
 Relate: nota do auditor, o que corrigiu e qualquer dúvida de conteúdo.
